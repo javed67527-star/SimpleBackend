@@ -1,0 +1,20 @@
+{
+  "name": "javibackend",
+  "version": "1.0.0",
+  "description": "A Basic Backend Web AppDeploy",
+  "keywords": [
+    "node",
+    "javi"
+  ],
+  "license": "ISC",
+  "author": "Javed Ali",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
